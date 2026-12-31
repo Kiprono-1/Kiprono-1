@@ -1,0 +1,6 @@
+{
+  "name": "SecForge",
+  "description": "Dark-theme terminal GitHub profile studio for penetration testing and threat analysis portfolios, custom READMEs, vulnerability research, interactive skill graphs, exportable reports, and deployable project templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
